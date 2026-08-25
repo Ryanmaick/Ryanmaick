@@ -9,7 +9,7 @@ I'm passionate about technology and focused on becoming a Front-End developer.
 ⚡ Tech Stack
 <p> <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,git,python" /> </p>
 🌐 Connect with me
-<p> <a href="https://www.linkedin.com/in/ryan-maick-8368a92b1/"> <img src="https://skillicons.dev/icons?i=linkedin"/> </a> <a href="https://www.instagram.com/ryan.maick/"> <img src="https://skillicons.dev/icons?i=instagram"/> </a> </p>
+<p> <a href="https://www.linkedin.com/in/ryan-maick-8368a92b1/"> </a> <a href="https://www.instagram.com/ryan.maick/"> </a> </p>
 
 ⭐ Always learning and building new things
 

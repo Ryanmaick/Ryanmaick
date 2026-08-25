@@ -17,9 +17,6 @@ Conteúdo
 <a href="https://www.linkedin.com/in/ryan-maick-8368a92b1/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
-<a href="https://www.instagram.com/ryan.maick/">
-<img src="https://skillicons.dev/icons?i=instagram"/>
-</a>
 </p>
 ---
  
